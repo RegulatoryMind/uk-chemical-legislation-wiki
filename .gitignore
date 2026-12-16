@@ -1,0 +1,23 @@
+# generated HTML edition
+build/
+*.html
+!tools/template.html
+
+# working files of parallel ingests and local originals
+contrib/
+pdf/
+
+# Obsidian personal state
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+
+# local originals of the UK edition
+raw data/
+.tools/
