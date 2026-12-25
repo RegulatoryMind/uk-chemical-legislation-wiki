@@ -2,7 +2,7 @@
 
 # 🧪 UK Chemical Legislation Wiki
 
-**67 UK chemical legal texts in clean Markdown + a 269-page, AI-built, fully cited wiki that explains how they fit together – in Great Britain, Northern Ireland and against the EU.**
+**67 UK chemical legal texts in clean Markdown + a 269-page, fully cited wiki that explains how they fit together – in Great Britain, Northern Ireland and against the EU.**
 
 Built for regulatory affairs experts, product stewards, formulators and anyone building **AI tools on UK chemical law**.
 
