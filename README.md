@@ -15,7 +15,7 @@ Built for regulatory affairs experts, product stewards, formulators and anyone b
 ![Broken links](https://img.shields.io/badge/broken_links-0-brightgreen)
 ![Format](https://img.shields.io/badge/format-Markdown_%7C_Obsidian-black)
 
-[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/uk/chemicals/) · [**EU edition**](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) · [**US edition**](https://github.com/RegulatoryMind/us-chemical-legislation-wiki)
+[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/uk/chemicals/) · [**EU edition**](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) · [**US edition**](https://github.com/RegulatoryMind/us-chemical-legislation-wiki) · [**China edition**](https://github.com/RegulatoryMind/cn-chemical-legislation-wiki)
 
 </div>
 
@@ -35,7 +35,7 @@ This repository gives you three things, free to reuse:
 
 🌐 **See it online at [legislationwiki.com/uk](https://legislationwiki.com/uk/chemicals/)** – the same knowledge base published as a searchable website, next to the [EU](https://legislationwiki.com/eu/) and [US](https://legislationwiki.com/us/chemicals/) editions.
 
-🇪🇺🇺🇸 **Sister repositories:** [EU Chemical Legislation Wiki](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) (101 EU acts) and [US Chemical Legislation Wiki](https://github.com/RegulatoryMind/us-chemical-legislation-wiki) (190 US federal texts) – same structure, same method.
+🇪🇺🇺🇸🇨🇳 **Sister repositories:** [EU Chemical Legislation Wiki](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) (101 EU acts), [US Chemical Legislation Wiki](https://github.com/RegulatoryMind/us-chemical-legislation-wiki) (190 US federal texts) and [China Chemical Legislation Wiki](https://github.com/RegulatoryMind/cn-chemical-legislation-wiki) (12 texts, wiki in English and Chinese) – same structure, same method.
 
 ---
 
